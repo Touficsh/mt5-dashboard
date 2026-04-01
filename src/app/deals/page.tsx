@@ -19,6 +19,7 @@ const COLUMNS: Column[] = [
   { key: "tp", label: "T/P", format: "price" },
   { key: "reason", label: "Reason" },
   { key: "commission", label: "Commission", format: "currency" },
+  { key: "fee", label: "Fee", format: "currency" },
   { key: "swap", label: "Swap", format: "currency" },
   { key: "profit", label: "Profit", format: "currency" },
   { key: "currency", label: "Currency" },

@@ -19,6 +19,7 @@ export interface ClientDeal {
   tp: number;
   reason: string;
   commission: number;
+  fee: number;
   swap: number;
   profit: number;
   currency: string;
